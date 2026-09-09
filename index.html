@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Rifki Ahmad Maulana — Fullstack Developer building hospital information systems, REST API integrations, and real-time dashboards.">
+
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link rel="alternate icon" href="assets/images/favicon.png">
+    <title>Rifki Ahmad Maulana — Fullstack Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="nav" id="nav">
+        <div class="container nav__inner">
+            <a href="#top" class="nav__logo">
+                <span class="nav__dot" aria-hidden="true"></span>
+                rifkiahmadm
+            </a>
+
+            <nav class="nav__links" id="navLinks" aria-label="Primary">
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#work">Work</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact" class="nav__cta">Contact</a>
+            </nav>
+
+            <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="top">
+
+        <section class="hero">
+            <div class="container">
+                <h1 class="hero__title">
+                    <span class="hero__line reveal">Rifki Ahmad</span>
+                    <span class="hero__line reveal" style="--d:.1s"><em>Maulana</em></span>
+                </h1>
+
+                <div class="hero__grid">
+                    <div class="hero__intro">
+                        <p class="hero__role reveal" style="--d:.2s">Fullstack Developer</p>
+                        <p class="hero__desc reveal" style="--d:.3s">
+                            I turn complex systems into reliable, easy-to-use web products —
+                            from backend integrations to polished interfaces. Detail-oriented
+                            by habit, fullstack by practice.
+                        </p>
+                        <div class="hero__actions reveal" style="--d:.4s">
+                            <a href="#work" class="btn btn--primary">
+                                View my work
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 5v14M19 12l-7 7-7-7" />
+                                </svg>
+                            </a>
+                            <a href="#contact" class="btn btn--ghost">
+                                Get in touch
+                            </a>
+                        </div>
+                    </div>
+
+                    <ul class="hero__meta reveal" style="--d:.5s">
+                        <li>
+                            <span>Based in</span>
+                            Bandung, Indonesia
+                        </li>
+                        <li>
+                            <span>Email</span>
+                            <a href="mailto:rifkiahmadm15@gmail.com">rifkiahmadm15@gmail.com</a>
+                        </li>
+                        <li>
+                            <span>Currently</span>
+                            Fullstack Developer at a healthcare tech company
+                        </li>
+                        <li>
+                            <span>Studying</span>
+                            Information Systems — Universitas Terbuka
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section__head reveal">
+                    <span class="label">About</span>
+                    <h2 class="section__title">A developer who cares about <em>structure</em> and <em>detail</em>.</h2>
+                </div>
+
+                <div class="about__grid">
+                    <div class="about__photo reveal">
+                        <img src="assets/images/profile.png" alt="Rifki Ahmad Maulana" loading="lazy">
+                    </div>
+
+                    <div class="about__body">
+                        <p class="reveal">
+                            I'm a Fullstack Developer currently building hospital information
+                            systems at PT. Pandawa Yogaswara Abadi Teknologi — maintaining a
+                            large PHP (CodeIgniter) codebase, shipping new modules, and wiring
+                            integrations between systems like SIMRS–LIS and SIMRS–BPJS (VCLAIM).
+                        </p>
+                        <p class="reveal" style="--d:.1s">
+                            Before going full-time into development, I spent two years managing
+                            banking document archives at Bank Rakyat Indonesia — work that trained
+                            me to be precise, structured, and comfortable with audited processes.
+                            That habit carries into how I write code today.
+                        </p>
+                        <p class="reveal" style="--d:.2s">
+                            I study Information Systems at Universitas Terbuka, and outside of work
+                            I've handled design &amp; IT for my community organization KURMA since 2017.
+                        </p>
+
+                        <div class="about__education reveal" style="--d:.3s">
+                            <h3 class="label">Education</h3>
+                            <ul>
+                                <li>
+                                    <strong>Universitas Terbuka</strong>
+                                    <span>B.Sc. Information Systems · 2023 — Present</span>
+                                </li>
+                                <li>
+                                    <strong>SMK Negeri 13 Bandung</strong>
+                                    <span>Software Engineering · 2019 — 2022</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="experience">
+            <div class="container">
+                <div class="section__head reveal">
+                    <span class="label">Experience</span>
+                    <h2 class="section__title">Where I've <em>worked</em>.</h2>
+                </div>
+
+                <div class="timeline">
+                    <article class="timeline__item reveal">
+                        <div class="timeline__head">
+                            <div>
+                                <h3>Fullstack Developer</h3>
+                                <p class="timeline__org">PT. Pandawa Yogaswara Abadi Teknologi</p>
+                            </div>
+                            <span class="timeline__date">Feb 2025 — Present</span>
+                        </div>
+                        <ul class="timeline__points">
+                            <li>Maintain, debug, and extend a hospital information system (SIMRS) built on PHP /
+                                CodeIgniter.</li>
+                            <li>Build REST API integrations between SIMRS and external systems — LIS for laboratory
+                                sync, VCLAIM for BPJS.</li>
+                            <li>Develop real-time dashboard and reporting modules on top of SIMRS data.</li>
+                            <li>Build dynamic CMS company profiles for hospitals and client companies.</li>
+                            <li>Implement responsive, user-friendly interfaces from Figma designs.</li>
+                        </ul>
+                    </article>
+
+                    <article class="timeline__item reveal">
+                        <div class="timeline__head">
+                            <div>
+                                <h3>Administration &amp; Archive Management</h3>
+                                <p class="timeline__org">PT. Bringin Karya Sejahtera — placed at Bank Rakyat Indonesia
+                                </p>
+                            </div>
+                            <span class="timeline__date">Oct 2022 — Oct 2024</span>
+                        </div>
+                        <ul class="timeline__points">
+                            <li>Managed banking document archives (physical &amp; digital) through to secure disposal,
+                                per data-security policy.</li>
+                            <li>Maintained the electronic document database with structured validation and access
+                                procedures.</li>
+                            <li>Supported internal and external audits by guaranteeing data completeness and document
+                                security.</li>
+                            <li>Produced monthly document-management reports for management evaluation.</li>
+                        </ul>
+                    </article>
+
+                    <article class="timeline__item reveal">
+                        <div class="timeline__head">
+                            <div>
+                                <h3>Web Developer Intern</h3>
+                                <p class="timeline__org">PT. Satu Visi Kreasi Indonesia (Savikindo)</p>
+                            </div>
+                            <span class="timeline__date">Oct 2021 — Jun 2022</span>
+                        </div>
+                        <ul class="timeline__points">
+                            <li>Designed web interfaces in Figma.</li>
+                            <li>Built a CV landing page "Simak — Monitoring" with Nuxt.js and an internship landing page
+                                with Vue.js.</li>
+                            <li>Developed REST APIs with Lumen.</li>
+                        </ul>
+                    </article>
+
+                    <article class="timeline__item reveal">
+                        <div class="timeline__head">
+                            <div>
+                                <h3>Designer, IT Support &amp; Media</h3>
+                                <p class="timeline__org">Kumpulan Remaja Margamulya (KURMA) — Organization</p>
+                            </div>
+                            <span class="timeline__date">2017 — Present</span>
+                        </div>
+                        <ul class="timeline__points">
+                            <li>Create visual designs (posters, banners) for events and social media.</li>
+                            <li>Provide IT support for the organization's operational needs.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="work">
+            <div class="container">
+                <div class="section__head reveal">
+                    <span class="label">Selected Work</span>
+                    <h2 class="section__title">Things I've <em>built</em>.</h2>
+                </div>
+
+                <div class="projects">
+                    <article class="project reveal">
+                        <div class="project__media">
+                            <img src="assets/images/bloodbank.png" alt="BloodBank — Donate The Blood" loading="lazy">
+                            <div class="project__overlay">
+                                <p>
+                                    A blood donation platform covering blood collection, storage,
+                                    and transfusion workflows — including blood-type matching and
+                                    safety checks before use.
+                                </p>
+                                <div class="project__tags">
+                                    <span>Frontend</span>
+                                    <span>Web App</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project__foot">
+                            <h3 class="project__title">BloodBank — Donate The Blood</h3>
+                            <span class="project__kind">Frontend</span>
+                        </div>
+                    </article>
+
+                    <article class="project reveal" style="--d:.1s">
+                        <div class="project__media">
+                            <img src="assets/images/hospital.png" alt="Hospital Management System" loading="lazy">
+                            <div class="project__overlay">
+                                <p>
+                                    A system that manages healthcare information across hospital
+                                    departments, helping providers complete clinical and
+                                    administrative work effectively.
+                                </p>
+                                <div class="project__tags">
+                                    <span>Frontend</span>
+                                    <span>Healthcare</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project__foot">
+                            <h3 class="project__title">Hospital Management System</h3>
+                            <span class="project__kind">Frontend</span>
+                        </div>
+                    </article>
+
+                    <article class="project reveal" style="--d:.2s">
+                        <div class="project__media">
+                            <img src="assets/images/tba.png" alt="Perkiraan Tinggi Badan Anak" loading="lazy">
+                            <div class="project__overlay">
+                                <p>
+                                    Aplikasi untuk memperkirakan tinggi badan anak berdasarkan
+                                    tinggi kedua orang tua — dapat diakses dari smartphone,
+                                    tablet, maupun komputer.
+                                </p>
+                                <div class="project__tags">
+                                    <span>JavaScript</span>
+                                    <span>Tailwind CSS</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project__foot">
+                            <h3 class="project__title">Perkiraan Tinggi Badan Anak</h3>
+                            <span class="project__kind">JavaScript</span>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section__head reveal">
+                    <span class="label">Skills</span>
+                    <h2 class="section__title">Tools of the <em>trade</em>.</h2>
+                </div>
+
+                <div class="skills__grid">
+                    <div class="skill-col reveal">
+                        <h3>Languages</h3>
+                        <ul>
+                            <li><span class="skill-dot"></span>PHP</li>
+                            <li><span class="skill-dot"></span>JavaScript</li>
+                            <li><span class="skill-dot"></span>HTML &amp; CSS</li>
+                            <li><span class="skill-dot"></span>SQL</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-col reveal" style="--d:.1s">
+                        <h3>Frameworks</h3>
+                        <ul>
+                            <li><span class="skill-dot"></span>CodeIgniter</li>
+                            <li><span class="skill-dot"></span>Laravel / Lumen</li>
+                            <li><span class="skill-dot"></span>Vue.js / Nuxt.js</li>
+                            <li><span class="skill-dot"></span>React.js</li>
+                            <li><span class="skill-dot"></span>Bootstrap / Tailwind CSS</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-col reveal" style="--d:.2s">
+                        <h3>Data &amp; Integration</h3>
+                        <ul>
+                            <li><span class="skill-dot"></span>PostgreSQL</li>
+                            <li><span class="skill-dot"></span>MySQL</li>
+                            <li><span class="skill-dot"></span>REST API</li>
+                            <li><span class="skill-dot"></span>Realtime Dashboards</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-col reveal" style="--d:.3s">
+                        <h3>Tools &amp; Soft Skills</h3>
+                        <ul>
+                            <li><span class="skill-dot"></span>Git</li>
+                            <li><span class="skill-dot"></span>Figma</li>
+                            <li><span class="skill-dot"></span>Problem Solving</li>
+                            <li><span class="skill-dot"></span>Teamwork &amp; Communication</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact" id="contact">
+            <div class="container">
+                <div class="contact__grid">
+
+                    <div class="contact__lead">
+                        <span class="label reveal">Contact</span>
+                        <h2 class="contact__title reveal" style="--d:.05s">
+                            Let's build something <em>together</em>.
+                        </h2>
+                        <p class="contact__desc reveal" style="--d:.1s">
+                            Open to fullstack roles, freelance projects, or just a good
+                            conversation about web development. My inbox is always open —
+                            I usually reply within a day.
+                        </p>
+
+                        <div class="contact__cta reveal" style="--d:.15s">
+                            <a href="mailto:rifkiahmadm15@gmail.com" class="btn btn--primary">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                                    <path d="m22 7-10 6L2 7" />
+                                </svg>
+                                Send an email
+                            </a>
+                            <a href="https://www.linkedin.com/in/rifkiahmadm/" target="_blank" rel="noopener"
+                                class="btn btn--ghost">
+                                Connect on LinkedIn
+                            </a>
+                        </div>
+                    </div>
+
+                    <ul class="contact__cards">
+                        <li class="reveal" style="--d:.1s">
+                            <a href="mailto:rifkiahmadm15@gmail.com">
+                                <span class="label">Email</span>
+                                <strong>rifkiahmadm15@gmail.com</strong>
+                                <span class="contact__go" aria-hidden="true">↗</span>
+                            </a>
+                        </li>
+                        <li class="reveal" style="--d:.18s">
+                            <a href="https://www.linkedin.com/in/rifkiahmadm/" target="_blank" rel="noopener">
+                                <span class="label">LinkedIn</span>
+                                <strong>Rifki Ahmad Maulana</strong>
+                                <span class="contact__go" aria-hidden="true">↗</span>
+                            </a>
+                        </li>
+                        <li class="reveal" style="--d:.26s">
+                            <a href="https://github.com/rifkibkr15" target="_blank" rel="noopener">
+                                <span class="label">GitHub</span>
+                                <strong>@rifkibkr15</strong>
+                                <span class="contact__go" aria-hidden="true">↗</span>
+                            </a>
+                        </li>
+                        <li class="reveal" style="--d:.34s">
+                            <a href="https://www.instagram.com/rifkiiaamd/" target="_blank" rel="noopener">
+                                <span class="label">Instagram</span>
+                                <strong>@rifkiiaamd</strong>
+                                <span class="contact__go" aria-hidden="true">↗</span>
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+
+                <div class="footer__lead">
+                    <span class="footer__logo"><span class="nav__dot" aria-hidden="true"></span> rifkiahmadm</span>
+                    <p class="footer__tag">
+                        Fullstack Developer based in Bandung — building systems that stay
+                        reliable long after launch.
+                    </p>
+                    <div class="footer__social">
+                        <a href="https://github.com/rifkibkr15" target="_blank" rel="noopener" aria-label="GitHub">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.66.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/rifkiahmadm/" target="_blank" rel="noopener"
+                            aria-label="LinkedIn">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z" />
+                            </svg>
+                        </a>
+                        <a href="https://www.instagram.com/rifkiiaamd/" target="_blank" rel="noopener"
+                            aria-label="Instagram">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <circle cx="12" cy="12" r="4.5" />
+                                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer__col">
+                    <span class="label">Sitemap</span>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#work">Work</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col footer__clock">
+                    <span class="label">Local time · Bandung</span>
+                    <time id="clock" class="clock__time" datetime="">--:--:--</time>
+                    <span class="clock__date" id="clockDate">WIB (UTC+7)</span>
+                </div>
+
+            </div>
+
+            <div class="footer__bar">
+                <span>© <span id="year"></span> Rifki Ahmad Maulana</span>
+                <a href="#top" class="footer__top">Back to top ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
