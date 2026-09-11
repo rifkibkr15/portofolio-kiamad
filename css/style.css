@@ -784,12 +784,34 @@ a {
     }
 
     .project__overlay {
-        opacity: 1;
-        background: linear-gradient(to top, rgba(14, 14, 12, .9) 0%, rgba(14, 14, 12, .45) 55%, transparent 100%);
+        opacity: 0;
+        background: linear-gradient(to top, rgba(14, 14, 12, .92) 0%, rgba(14, 14, 12, .72) 45%, rgba(14, 14, 12, .1) 100%);
+        pointer-events: none;
+        transition: opacity .35s ease;
     }
 
-    .project__overlay p,
-    .project__overlay .project__tags {
+    .project__overlay p {
+        max-height: 35vh;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior: contain;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 18px), transparent 100%);
+        mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 18px), transparent 100%);
+    }
+
+    .project__overlay p::-webkit-scrollbar {
+        display: none;
+    }
+
+    .project.overlay-active .project__overlay {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .project.overlay-active .project__overlay p,
+    .project.overlay-active .project__overlay .project__tags {
         transform: none;
     }
 }

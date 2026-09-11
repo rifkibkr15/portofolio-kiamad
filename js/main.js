@@ -53,3 +53,21 @@ const tick = () => {
 };
 tick();
 setInterval(tick, 1000);
+
+// Mobile: tap to show project overlay
+if ('ontouchstart' in window || matchMedia('(max-width:720px)').matches) {
+    document.querySelectorAll('.project').forEach(card => {
+        card.addEventListener('click', e => {
+            // Don't block link clicks
+            if (e.target.closest('a')) return;
+            e.stopPropagation();
+            const isActive = card.classList.contains('overlay-active');
+            // Close all others
+            document.querySelectorAll('.project.overlay-active').forEach(c => c.classList.remove('overlay-active'));
+            if (!isActive) card.classList.add('overlay-active');
+        });
+    });
+    document.addEventListener('click', () => {
+        document.querySelectorAll('.project.overlay-active').forEach(c => c.classList.remove('overlay-active'));
+    });
+}
